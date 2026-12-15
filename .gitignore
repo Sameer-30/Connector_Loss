@@ -1,0 +1,9 @@
+*
+!*/
+!.gitignore
+!README.md
+!requirements.txt
+!model/*.py
+!figures/code/*.py
+venv/
+__pycache__/

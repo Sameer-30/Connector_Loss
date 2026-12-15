@@ -1,0 +1,5 @@
+openseespy
+numpy
+scipy
+pandas
+matplotlib
